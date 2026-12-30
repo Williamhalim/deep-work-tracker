@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deep Work Tracker</title>
+<meta name="claude:search" content="A desktop-style focus timer and time tracker. Start flexible Pomodoro sessions per activity, log interruptions with one press, track breaks, and see weekly, monthly and yearly hours in charts. Also a deep work log or time tracking app.">
+<link rel="stylesheet" href="styles.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#1d6fd0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Deep Work">
+</head>
+<body>
+<div class="wrap">
+<header><h1>Deep Work Tracker</h1><nav id="nav"></nav></header>
+<div id="alarm" role="alert"></div>
+<div id="warn"></div>
+<main id="main"></main>
+<div class="small mute row"><span id="sync">Loading saved records…</span><span id="deskbar" class="row"></span></div>
+</div>
+<dialog id="dlg"></dialog>
+<div id="tip"></div>
+<div id="toast" role="status"><span id="toasttext"></span><button data-a="undo">Undo</button></div>
+<script src="app.js"></script>
+<script src="extra.js"></script>
+<script src="sync.js"></script>
+</body>
+</html>
